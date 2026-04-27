@@ -1,0 +1,114 @@
+{
+  "loader": {
+    "lines": [
+      "Initializing system core...",
+      "Loading neural networks...",
+      "Connecting to Cloudera cluster...",
+      "Establishing GCP tunnel...",
+      "Injecting Vibe Coding modules...",
+      "System ready. Access granted."
+    ]
+  },
+  "nav": {
+    "home": "Home",
+    "experience": "Experience",
+    "skills": "Skills",
+    "services": "Services",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, my name is",
+    "title": "Senior Data Developer & AI-Enhanced Engineer",
+    "about": "Senior Software Engineer specializing in the convergence of Big Data and modern React architectures. Pioneer in the adoption of Agentic Workflows and \"Vibe Coding\", I integrate advanced language models (Claude/Gemini) to orchestrate complex data ecosystems.",
+    "cta_projects": "View Projects",
+    "cta_cv": "Download CV"
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "present": "Present",
+    "items": [
+      {
+        "company": "CORPORACIÓN CONSULTEC TI PANAMÁ, S. A",
+        "role": "Data Analyst / Data Developer",
+        "period": "Sep 2025 - Present",
+        "description": "Leading data analysis initiatives and development of scalable technological solutions for the Panamanian market.",
+        "locked": true
+      },
+      {
+        "company": "Woombat Consulting Group",
+        "role": "Data Consultant",
+        "period": "2021 - Present",
+        "description": "Data Analyst, Cloud Architecture, ETL Developer, and Web UI Developer. Intensive work with Cloudera services. Migration from Cloudera to GCP."
+      },
+      {
+        "company": "Dicmaj Technology",
+        "role": "Front-end React.js",
+        "period": "Nov 2020 - Sep 2021",
+        "description": "Web interface development using React.js and Next.js. UI/UX framework integration. REST and GraphQL API implementation."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Technical Core",
+    "terminal_welcome": "JSGS System v2.0.4 - Type \"help\" to list commands.",
+    "terminal_help": "Available commands:\n  ls skills     - List all technical categories\n  cat [index]   - View skills in a category (e.g., cat 1)\n  clear         - Clear terminal history\n  whoami        - Display system architect info",
+    "terminal_not_found": "Command not found: {{cmd}}. Type \"help\" for assistance.",
+    "terminal_suggestions": "Suggestions:",
+    "categories": [
+      {
+        "name": "Data Engineering",
+        "items": ["Python (PySpark)", "Cloudera Services", "ETL / ELT", "Streaming (Kafka/Spark)"]
+      },
+      {
+        "name": "Analytics & Databases",
+        "items": ["SQL & NoSQL", "Power BI", "Data Architecture", "Big Data Optimization"]
+      },
+      {
+        "name": "Frontend Development",
+        "items": ["React.js (Senior)", "JavaScript / TypeScript", "Styled Components", "Next.js"]
+      },
+      {
+        "name": "AI & Agentic Development",
+        "items": ["Vibe Coding (Claude/Gemini)", "Agentic Workflows", "Prompt Engineering", "AI-Driven Architecture"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Professional Services",
+    "items": [
+      {
+        "title": "Custom Software",
+        "description": "Customized technological solutions for companies, focused on efficiency and scalability."
+      },
+      {
+        "title": "Data Architecture",
+        "description": "Design of data ecosystems, ETLs, and streaming flows."
+      },
+      {
+        "title": "AI-Driven Development",
+        "description": "Implementation of AI-agent accelerated solutions via Vibe Coding."
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "institution": "United Corporation of Higher Education (CUN)",
+        "degree": "Systems Engineering",
+        "period": "Completed"
+      },
+      {
+        "institution": "National Learning Service (SENA)",
+        "degree": "ADSI Technologist",
+        "period": "Completed"
+      }
+    ]
+  },
+  "footer": {
+    "brand_desc": "Building the future of data and software with passion and precision.",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  }
+}

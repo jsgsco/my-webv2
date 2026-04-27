@@ -1,0 +1,114 @@
+{
+  "loader": {
+    "lines": [
+      "Iniciando núcleo del sistema...",
+      "Cargando redes neuronales...",
+      "Conectando a cluster Cloudera...",
+      "Estableciendo túnel GCP...",
+      "Inyectando módulos de Vibe Coding...",
+      "Sistema listo. Acceso concedido."
+    ]
+  },
+  "nav": {
+    "home": "Inicio",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "services": "Servicios",
+    "education": "Educación",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, mi nombre es",
+    "title": "Senior Data Developer & AI-Enhanced Engineer",
+    "about": "Ingeniero de Software Senior especializado en la convergencia de Big Data y arquitecturas modernas de React. Pionero en la adopción de Agentic Workflows y \"Vibe Coding\", integro modelos de lenguaje avanzados (Claude/Gemini) para orquestar ecosistemas de datos complejos y transformarlos en productos digitales de alto impacto.",
+    "cta_projects": "Ver Proyectos",
+    "cta_cv": "Descargar CV"
+  },
+  "experience": {
+    "title": "Experiencia Profesional",
+    "present": "Actualidad",
+    "items": [
+      {
+        "company": "CORPORACIÓN CONSULTEC TI PANAMÁ, S. A",
+        "role": "Analista de Datos / Data Developer",
+        "period": "Sep 2025 - Actualidad",
+        "description": "Liderando iniciativas de análisis de datos y desarrollo de soluciones tecnológicas escalables para el mercado panameño, integrando ecosistemas de datos complejos.",
+        "locked": true
+      },
+      {
+        "company": "Woombat Consulting Group",
+        "role": "Consultor de Datos",
+        "period": "2021 - Actualidad",
+        "description": "Analista de Datos, Cloud Architecture, Desarrollador ETL y Web UI Developer. Trabajo intensamente con Cloudera y sus principales servicios. Migración de datos de Cloudera a GCP."
+      },
+      {
+        "company": "Dicmaj Technology",
+        "role": "Front-end en React.js",
+        "period": "Nov 2020 - Sep 2021",
+        "description": "Desarrollo de interfaces web usando React.js y Next.js. Integración con frameworks UI/UX. Implementación de APIs REST y GraphQL."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Technical Core",
+    "terminal_welcome": "Sistema JSGS v2.0.4 - Escribe \"help\" para ver comandos.",
+    "terminal_help": "Comandos disponibles:\n  ls skills     - Lista todas las categorías técnicas\n  cat [index]   - Ver habilidades en una categoría (ej: cat 1)\n  clear         - Limpiar terminal\n  whoami        - Info del arquitecto del sistema",
+    "terminal_not_found": "Comando no encontrado: {{cmd}}. Escribe \"help\" para ayuda.",
+    "terminal_suggestions": "Sugerencias:",
+    "categories": [
+      {
+        "name": "Data Engineering",
+        "items": ["Python (PySpark)", "Cloudera Services", "ETL / ELT", "Streaming (Kafka/Spark)"]
+      },
+      {
+        "name": "Analytics & Databases",
+        "items": ["SQL & NoSQL", "Power BI", "Data Architecture", "Big Data Optimization"]
+      },
+      {
+        "name": "Frontend Development",
+        "items": ["React.js (Senior)", "JavaScript / TypeScript", "Styled Components", "Next.js"]
+      },
+      {
+        "name": "AI & Agentic Development",
+        "items": ["Vibe Coding (Claude/Gemini)", "Agentic Workflows", "Prompt Engineering", "AI-Driven Architecture"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Servicios Profesionales",
+    "items": [
+      {
+        "title": "Software a Medida",
+        "description": "Soluciones personalizadas para empresas, enfocadas en la eficiencia y escalabilidad."
+      },
+      {
+        "title": "Arquitectura de Datos",
+        "description": "Diseño de ecosistemas de datos, ETLs y flujos de streaming."
+      },
+      {
+        "title": "Desarrollo Impulsado por IA",
+        "description": "Implementación de soluciones aceleradas por agentes de IA mediante Vibe Coding."
+      }
+    ]
+  },
+  "education": {
+    "title": "Educación",
+    "items": [
+      {
+        "institution": "Corporación Unificada Nacional de Educación Superior (CUN)",
+        "degree": "Ingeniería en Sistemas",
+        "period": "Completado"
+      },
+      {
+        "institution": "Servicio Nacional de Aprendizaje (SENA)",
+        "degree": "Tecnólogo en ADSI",
+        "period": "Completado"
+      }
+    ]
+  },
+  "footer": {
+    "brand_desc": "Construyendo el futuro de los datos y el software con pasión y precisión.",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados."
+  }
+}
